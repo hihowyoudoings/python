@@ -53,4 +53,4 @@ class Television:
         if self.muted:
             return f"Power = {self.status}, Channel = {self.channel}, Volume = {Television.MIN_VOLUME}"
         else:
-            return f"Power = {self.status}, Channel = {self.channel}, Volume = {self.volume}"
+            return f"Power = {self.status}, Channel = {self.channel}, Volume = {self.volume}" 
